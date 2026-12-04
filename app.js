@@ -10,7 +10,7 @@ const projectsData = {
     authors: ['Dr. Adinarayana Badveeti', 'Ayush Chauhan'],
     venue: 'Sustainable Intelligent Infrastructure (SII) - Submission',
     year: '2026',
-    status: 'Submitted',
+    status: 'Under Review',
     pdfLink: 'Papers/Modeling of Seasonal Dynamics for Traffic-Dominant Particulate Matter Pollution in The Indo-Gangetic Plain- Using Multi-Scale Wavelet Analysis, Source Apportionment, And Episode-Specific Control Strategies.pdf'
   },
   'sukhna-water-transport': {
@@ -23,7 +23,7 @@ const projectsData = {
     authors: ['Badveeti Adinarayana', 'Ayush Chauhan'],
     venue: '41st IAHR World Congress (Extended Abstract)',
     year: '2025',
-    status: 'Conference Submission',
+    status: 'Extended Abstract',
     pdfLink: 'Papers/SUSTAINABLE WATER TRANSPORT AND LAKE RESTORATION- INTEGRATING AI AND SATELLITE DATA FOR SUKHNA LAKE IN CHANDIGARH GREEN CITY, INDIA FOR ACHIEVING TO SDGs-2030.pdf'
   },
   'sukhna-ai-restoration': {
@@ -32,11 +32,12 @@ const projectsData = {
     description: 'Sukhna Lake case study combining AI and satellite imagery to guide restoration strategies.',
     fullDescription: `Abstract: This paper proposes a comprehensive methodology to address eutrophication and ecological degradation in Sukhna Lake, Chandigarh, using AI-driven predictive modeling combined with eco-innovative solutions. By leveraging satellite remote sensing data from Landsat-7 ETM+ and ASTER along with in-situ measurements, this framework enables the prediction of key water quality parameters and recommends sustainable, nature-based interventions. The proposed model forecasts trends in eutrophication using parameters such as Secchi Disk Transparency (SDT), Chlorophyll-a, and Land Surface Temperature (LST), while introducing floating treatment wetlands and bioremediation as adaptive solutions to reduce nutrient inflow. This framework aims to deliver a proactive, scalable approach for urban lake restoration, providing essential insights into sustainable ecosystem management practices globally.`,
     technologies: ['Remote Sensing', 'AI Modeling', 'Water Quality', 'GIS'],
-    metrics: ['CISSC 2025 submission', 'Sukhna Lake case study'],
+    metrics: ['Published in JERA, pp. 317-321', 'Presented at CISSC 2025', 'Sukhna Lake case study'],
     authors: ['Ayush Chauhan', 'Dr. Badveeti Adinarayana'],
-    venue: 'CISSC 2025',
-    year: '2025',
-    status: 'Conference Submission',
+    venue: 'Journal of Engineering Research and Applications (JERA), CISSC 2025 proceedings',
+    year: '2026',
+    status: 'Published',
+    liveLink: 'https://www.jera.co.in/articles/1ddf70a6-f40c-4401-ab65-e98212448a98',
     pdfLink: 'Papers/AI-Driven Predictive Modelling and Sustainable Interventions for Lake Restoration.pdf'
   },
   'gender-cycling-ai': {
@@ -45,9 +46,9 @@ const projectsData = {
     description: 'Published study on gender-specific cycling behavior, motivators, and constraints in Chandigarh.',
     fullDescription: `Abstract: Gender differences in cycling patterns, motivators, and constraints in Chandigarh, India were studied by researchers from Punjab Engineering College. The primary objective is to explore the gender-specific differences in cycling behaviour, including the distinct patterns, motivators, and constraints experienced by male and female cyclists. A secondary objective is to provide actionable policy recommendations to enhance cycling infrastructure and promote cycling as a sustainable mode of transportation and recreation in Chandigarh. The researchers collected data on traffic flow at intersections in different zones, conducted online and field surveys, and analyzed regulations and guidelines regarding Non-Motorized Transportation modes established by local governmental entities in Chandigarh. The study found that male cyclists predominantly used bicycles for commuting short distances efficiently, while females gravitated toward recreational cycling. Safety concerns were identified as a deterrent to daily commuting by bicycle, particularly affecting female cyclists. Dedicated cycling infrastructure and gender-sensitive policies were found to be vital for increasing female participation in cycling. Social norms and responsibilities also influenced women's cycling habits. Despite gender differences, both genders shared an interest in cycling for exercise and recreation. The study emphasized the need for gender-sensitive policies, urban planning initiatives, and improved safety measures to promote cycling as a sustainable and safe mode of transportation and recreation in Chandigarh. Improving safety protocols for cyclists of all genders is vital to reducing accidents and promoting cycling as a safe and practical mode of transportation within the city. The study provides evidence for making effective policy changes and infrastructure improvements to make Chandigarh more inclusive and biker-friendly. Promoting cycling as a sustainable mode of transportation and recreation among women is crucial for developing inclusive and sustainable urban areas. The researchers proposed machine learning techniques such as decision trees, random forest, and gradient boosting to examine the relationship between gender and cycling patterns, motivators, and constraints. Thematic analysis was used on collected qualitative data to identify recurring themes, patterns, and nuances. Analysis of the current cycle tracks in Chandigarh was done using photographic surveys and public polls. The team identified a lack of data on gender differences in cycling in Chandigarh, India. Such data is essential to improve the conditions of cycle tracks in the city since men and women have different cycling requirements. The study highlights the importance of gender-sensitive policies and urban planning initiatives in Chandigarh. In conclusion, the study provides valuable insights into gender differences in cycling patterns, motivators, and constraints in Chandigarh, India. The study emphasizes the need for gender-sensitive policies, urban planning initiatives, and improved safety measures to promote cycling as a sustainable and safe mode of transportation and recreation within the city.`,
     technologies: ['Survey Research', 'Machine Learning', 'NMT Policy'],
-    metrics: ['Innovative Infrastructure Solutions (2024)', 'Policy recommendations for inclusive cycling'],
+    metrics: ['Published in Innovative Infrastructure Solutions (Springer, 2024)', 'Policy recommendations for inclusive cycling'],
     authors: ['B. Adinarayana', 'Ayush Chauhan', 'Balkaran Singh Sohal', 'Aryan', 'Reetik Kumar', 'Shubham Sharma'],
-    venue: 'Innovative Infrastructure Solutions',
+    venue: 'Innovative Infrastructure Solutions (Springer)',
     year: '2024',
     status: 'Published',
     pdfLink: 'Papers/Development of AI model for gender differences in bicycle mobility of green urban areas.pdf',
@@ -59,11 +60,11 @@ const projectsData = {
     description: 'Context-specific pedestrian safety modeling for educational and recreational zones aligned with SDGs-2030.',
     fullDescription: `Abstract: In developing countries like India, especially in well-planned cities such as Chandigarh, pedestrian safety at urban intersections is shaped by factors including population density, land-use patterns, public transport availability, and surrounding activity intensity. Improving pedestrian safety at congested intersections requires integrating these context-specific factors into traffic planning, design, and management. This study aims to model pedestrian walking behaviour parameters and enhance pedestrian safety through a comprehensive, evidence-based approach aligned with Sustainable Development Goal 11, which emphasizes inclusive, safe, resilient, and sustainable urban development. The study employs a robust methodology involving detailed field observations and systematic data collection at selected high-congestion intersections. Key parameters influencing pedestrian behavior such as traffic flow, pedestrian volume and density, signal control, and crossing characteristics are analyzed to understand movement patterns and interaction dynamics. Both quantitative and qualitative analyses are used to capture behavioral complexity in diverse urban settings. The findings offer valuable insights for urban planners and policymakers, supporting informed decisions for developing safer, more efficient, and pedestrian-friendly infrastructure. The study highlights the importance of context-sensitive, location-specific interventions to improve pedestrian safety, traffic operations, and sustainable urban mobility for all road users.`,
     technologies: ['Traffic Analysis', 'Safety Modeling', 'Field Observation'],
-    metrics: ['SAFEIND 2026 submission', 'SDG-11 focus'],
+    metrics: ['Accepted at SAFEIND 2026, NIT Warangal', 'SDG-11 focus'],
     authors: ['Dr. Adinarayana Badveeti', 'Ayush Chauhan', 'Aryan', 'Reetik Kumar', 'Kasinayana Badweeti'],
-    venue: 'SAFEIND 2026 (SPARC Sponsored International Conference)',
+    venue: 'SAFEIND 2026, NIT Warangal (SPARC Sponsored International Conference)',
     year: '2026',
-    status: 'Submitted',
+    status: 'Accepted',
     pdfLink: 'Papers/Modeling Pedestrian Walking Behavior Parameters and Pedestrian Safety at Congested Urban Intersections in Educational and Recreational Zones for SDGs-2030.pdf'
   },
   'slow-moving-traffic-control': {
@@ -72,10 +73,11 @@ const projectsData = {
     description: 'Observational analysis of pedestrian and slow-moving traffic behavior to inform safer intersection design.',
     fullDescription: `Abstract: In developing countries like India, urban planners, traffic engineers, and policymakers must consider factors that impact pedestrian behaviour and safety, including population density, the presence of public transportation, and the nature and frequency of activities in specific areas. The study's objective is to enhance pedestrian safety by evaluating these characteristics when designing and implementing strategies for congested intersections in urban areas. The study employs an extensive observational analysis and data collection at intersections located within congested zones. By examining factors that influence pedestrian behaviour, such as traffic flow, pedestrian density, and traffic signals, the research aims to generate insights into the intricacies of navigating diverse urban landscapes. The findings can aid city planners and policymakers in making informed decisions regarding the design of safer and more efficient pedestrian infrastructure. The study underscores the significance of accounting for the unique characteristics of diverse urban areas in the design of pedestrian-friendly intersections. Through an analysis of both quantitative and qualitative aspects of pedestrian behaviour, the research offers a detailed understanding of the dynamics involved. This study underscores the significance of effectively employing context-specific interventions to address pedestrian behaviour, enhance safety, and optimize traffic flow in congested zones, supporting Sustainable Development Goal 11.`,
     technologies: ['Field Observation', 'Traffic Flow', 'Safety Planning'],
-    metrics: ['Innovative Infrastructure Solutions', 'Congested intersection focus'],
+    metrics: ['Presented at HSFEA 2023, UPES', 'Congested intersection focus'],
     authors: ['Dr. Badveeti Adinarayana', 'Ayush Chauhan', 'Aryan', 'Reetik Kumar'],
-    venue: 'Innovative Infrastructure Solutions',
-    status: 'Manuscript',
+    venue: 'HSFEA 2023, UPES Dehradun',
+    year: '2023',
+    status: 'Presented',
     pdfLink: 'Papers/Study of Pedestrian and Slow-moving Traffic Control Behaviour at Congested Intersections.docx'
   },
   'walkability-index-pec': {
@@ -84,11 +86,11 @@ const projectsData = {
     description: 'Linear Walkability Index (LWI) assessment for PEC campus using structured surveys and pedestrian metrics.',
     fullDescription: `Abstract: In developing countries like India, walkability is an important concept in sustainable urban design. Sustainable urbanisation and technological advancements have significantly transformed city landscapes, emphasizing the importance of sustainable living spaces in urban areas. Educational campuses, reflecting broader urban settings, are integral to this trend, with a walkability index as a key component. Walkability refers to how encouraging an area is to walking, influenced by factors such as pedestrian infrastructure, safety, accessibility, and environmental quality. This study examines the linear walkability index (LWI) scores of the Punjab Engineering College (PEC) campus, assessing its impact on students, faculty, and staff. The research aims to identify the strengths and weaknesses of existing pedestrian infrastructure, understand campus users' perceptions, evaluate environmental and aesthetic qualities of pedestrian spaces, and propose practical recommendations for improvement in a university campus. Using established frameworks like the Urban Walking Environment Context and the Pedestrian Level of Service (PLOS) model, the study employs surveys and observational methods to gather data. The findings reveal that while PEC boasts several strengths in existing pedestrian infrastructure, areas such as signage, aesthetic appeal, and sidewalk conditions need enhancement. The composite walkability score (CWS), calculated using a weighted scoring system, provides a quantitative summary of overall walkability. The final LWI score was 3.8 out of 5, indicating a generally positive but not perfect walkability environment. The study highlights the potential of campuses to serve as models for sustainable urban design, emphasizing the integration of walkability in PEC campus planning to achieve SDG-2030.`,
     technologies: ['LWI', 'Survey Design', 'PLOS', 'Urban Planning'],
-    metrics: ['TPMDC 2024 submission', 'Campus walkability metrics'],
+    metrics: ['Presented at TPMDC 2024, IIT Bombay', 'Campus walkability metrics'],
     authors: ['Dr. Badveeti Adinarayana', 'Ayush Chauhan', 'Aryan', 'Balkaran Singh Sohal'],
-    venue: 'TPMDC 2024',
+    venue: 'TPMDC 2024, IIT Bombay',
     year: '2024',
-    status: 'Conference Submission',
+    status: 'Presented',
     pdfLink: 'Papers/Developing of Walkability Index for University Green Campus.pdf'
   },
   'terrain-accessibility-gis-ahp': {
@@ -100,7 +102,8 @@ const projectsData = {
     metrics: ['1,176 habitations', '89.7% built-up accuracy', '4.95x accessibility disparity'],
     authors: ['Ayush Chauhan', 'Ravindra Kumar'],
     venue: 'CSIR-Central Road Research Institute (CRRI)',
-    status: 'Technical Report',
+    year: '2025',
+    status: 'Internship Report',
     pdfLink: 'Papers/Terrain-Sensitive Accessibility Modelling for Rural Settlements.pdf'
   }
 };
@@ -108,7 +111,7 @@ const blogData = {
   'smart-infrastructure': {
     title: 'The Future of Smart Infrastructure',
     category: 'Technology',
-    author: 'Ayush Chauhan',
+    author: 'Ayush',
     date: 'December 15, 2024',
     readTime: '5 min read',
     content: `
@@ -165,70 +168,10 @@ const blogData = {
     <p>The future is smart, connected, and sustainable. The question is not whether we'll adopt these technologies, but how quickly and effectively we can implement them to create better cities for everyone.</p>
     `
   },
-  'ml-transportation': {
-    title: 'Machine Learning in Transportation Engineering(In Press)',
-    category: 'Research',
-    author: 'Ayush Chauhan',
-    date: 'November 28, 2024',
-    readTime: '7 min read',
-    content: `
-    <h2>Introduction</h2>
-    <p>Transportation engineering is experiencing a revolutionary transformation through the integration of machine learning technologies. From traffic optimization to predictive maintenance, ML algorithms are solving complex transportation challenges that were previously impossible to address effectively.</p>
-
-    <h2>Traditional Challenges in Transportation</h2>
-    <p>Transportation systems face numerous challenges that traditional engineering approaches struggle to address comprehensively:</p>
-    <ul>
-      <li>Traffic congestion and inefficient signal timing</li>
-      <li>Unpredictable maintenance needs leading to costly failures</li>
-      <li>Suboptimal route planning and resource allocation</li>
-      <li>Limited ability to predict and respond to changing demand patterns</li>
-    </ul>
-
-    <h2>Machine Learning Applications</h2>
-
-    <h3>Traffic Flow Optimization</h3>
-    <p>Machine learning algorithms can analyze vast amounts of traffic data to optimize signal timing, predict congestion, and suggest alternative routes. Deep learning models process real-time traffic camera feeds, GPS data, and historical patterns to make intelligent decisions about traffic management.</p>
-
-    <h3>Predictive Maintenance</h3>
-    <p>ML models can predict when infrastructure components are likely to fail, allowing for proactive maintenance that reduces costs and prevents service disruptions. By analyzing sensor data from bridges, roads, and transit vehicles, these systems can identify patterns that precede failures.</p>
-
-    <h3>Demand Forecasting</h3>
-    <p>Transportation planners use machine learning to predict ridership, traffic volumes, and infrastructure usage patterns. This enables better resource allocation and long-term planning decisions.</p>
-
-    <h2>Case Studies</h2>
-
-    <h3>Smart Traffic Management in Urban Areas</h3>
-    <p>A recent project in Chandigarh implemented ML-based traffic optimization, resulting in a 20% reduction in average travel times and 15% decrease in fuel consumption. The system continuously learns from traffic patterns and adjusts signal timing accordingly.</p>
-
-    <h3>Predictive Maintenance for Bridge Infrastructure</h3>
-    <p>Using sensor data and machine learning, engineers can now predict bridge maintenance needs with 85% accuracy, reducing emergency repairs by 40% and extending infrastructure lifespan.</p>
-
-    <h2>Implementation Challenges</h2>
-    <p>While the potential is enormous, implementing ML in transportation faces several challenges:</p>
-    <ul>
-      <li><strong>Data Quality:</strong> ML models require high-quality, consistent data</li>
-      <li><strong>Integration:</strong> Connecting ML systems with existing infrastructure</li>
-      <li><strong>Scalability:</strong> Ensuring solutions work across different scales and contexts</li>
-      <li><strong>Interpretability:</strong> Understanding how ML models make decisions</li>
-    </ul>
-
-    <h2>Future Directions</h2>
-    <p>The future of ML in transportation engineering includes:</p>
-    <ul>
-      <li>Autonomous vehicle integration with infrastructure systems</li>
-      <li>Real-time adaptive traffic management</li>
-      <li>Predictive safety systems that prevent accidents</li>
-      <li>Sustainable transportation optimization</li>
-    </ul>
-
-    <h2>Conclusion</h2>
-    <p>Machine learning is transforming transportation engineering from reactive to predictive, from static to adaptive. As these technologies mature, we can expect even more sophisticated applications that will make transportation safer, more efficient, and more sustainable.</p>
-    `
-  },
   'sustainable-planning': {
     title: 'Sustainable Urban Planning with Data Science',
     category: 'Engineering',
-    author: 'Ayush Chauhan',
+    author: 'Ayush',
     date: 'October 20, 2024',
     readTime: '6 min read',
     content: `
@@ -911,28 +854,23 @@ class ContactFormManager {
   }
 
   simulateFormSubmission() {
-    // Simulate form submission delay
-    const submitButton = this.form.querySelector('button[type="submit"]');
-    const originalText = submitButton.textContent;
+    // Static site: hand the message to the visitor's email app.
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+    const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
+    const body = encodeURIComponent(`${message}\n\n${name}\n${email}`);
+    window.location.href = `mailto:chauhanayush485@gmail.com?subject=${subject}&body=${body}`;
 
-    submitButton.textContent = 'Sending...';
-    submitButton.disabled = true;
-
-    setTimeout(() => {
-      if (this.form && this.successMessage) {
-        this.form.style.display = 'none';
-        this.successMessage.style.display = 'block';
-
-        // Reset form after success
-        setTimeout(() => {
-          this.form.reset();
-          this.form.style.display = 'block';
-          this.successMessage.style.display = 'none';
-          submitButton.textContent = originalText;
-          submitButton.disabled = false;
-        }, 5000);
-      }
-    }, 2000);
+    if (this.form && this.successMessage) {
+      this.form.style.display = 'none';
+      this.successMessage.style.display = 'block';
+      setTimeout(() => {
+        this.form.reset();
+        this.form.style.display = 'block';
+        this.successMessage.style.display = 'none';
+      }, 8000);
+    }
   }
 }
 

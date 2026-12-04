@@ -2343,3 +2343,81 @@ select.form-control {
     transform: translateY(-20px) rotate(180deg);
   }
 }
+
+/* Google Scholar text badge in the About links row */
+.contact-link--text .contact-icon {
+  font-size: 11px;
+  font-weight: 700;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #4285f4;
+  color: #fff;
+  margin-right: 12px;
+}
+
+/* Honours */
+.honours-section {
+  margin-bottom: var(--space-32);
+}
+
+.honours-section h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-24);
+}
+
+/* Contact form hint */
+.form-hint {
+  margin-top: var(--space-8);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+/* 3D map gallery */
+.map-gallery {
+  margin-top: var(--space-32);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--color-border);
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-20);
+}
+
+.map-card {
+  margin: 0;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.map-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.map-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.map-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--space-12) var(--space-16);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.map-card figcaption strong {
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+}
